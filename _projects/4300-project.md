@@ -2,6 +2,7 @@
 layout: project
 title: "MAE 4300: Engineering Ethics"
 description: "An ethical analysis of the Boeing 737 MAX."
+image: /assets/images/boeing737.jpg
 ---
 
 <img src="{{ '/assets/images/boeing737.jpg' | relative_url }}" 

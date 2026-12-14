@@ -2,8 +2,9 @@
 ---
 layout: project
 title: "MAE 4272: Wind Turbine Blade Design"
-description: "Design and experimental evaluation of a wind turbine optimized for low wind speeds."
-image: assets/images/4272-turbine.png
+description: Design and experimental testing of a wind turbine.
+technologies: [MATLAB, Fusion 360, LabVIEW]
+image: /assets/images/4272-turbine.png
 ---
 
 ## Project Overview
@@ -14,7 +15,7 @@ Working in a team of four, we designed, manufactured, and experimentally evaluat
 
 Our team selected the SG6043 airfoil for its aerodynamic performance at low Reynolds numbers. We incorporated varying chord lengths, blade twist, and taper to improve aerodynamic efficiency. Using MATLAB and Blade Element Momentum (BEM) theory, we predicted rotor torque, mechanical power, and bending stress. The blade geometry was developed in Fusion 360 and manufactured through 3D printing. Our theoretical model predicted a power output of 4.57 W at the design operating condition.
 
-![Blade CAD Model]({{ site.baseurl }}/assets/images/4272-cad.png)
+![Blade CAD Model]({{ "/assets/images/4272-cad.png" | relative_url }})
 
 *Figure 1. CAD model of the wind turbine blade.*
 
@@ -22,7 +23,7 @@ Our team selected the SG6043 airfoil for its aerodynamic performance at low Reyn
 
 We tested the turbine in a controlled wind tunnel using a magnetic particle brake, Pitot tube, rotational speed sensor, and LabVIEW. We collected 46 experimental data points and evaluated mechanical power, torque, power coefficient, and tip-speed ratio. Our turbine achieved a maximum measured power of 1.50 W at 1,998 RPM and a wind speed of 4.91 m/s. This was 4.16 times the maximum measured power of the baseline turbine. The blades maintained their structural integrity throughout testing.
 
-![Experimental Power Curve]({{ site.baseurl }}/assets/images/4272-power-curve.png)
+![Experimental Power Curve]({{ "/assets/images/4272-power-curve.png" | relative_url }})
 
 *Figure 2. Experimental power output compared with the baseline turbine.*
 

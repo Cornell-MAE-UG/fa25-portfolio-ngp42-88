@@ -1,8 +1,7 @@
-
 ---
 layout: project
-title: "MAE 4272: Wind Turbine Blade Design"
-description: Design and experimental testing of a wind turbine.
+title: MAE 4272 Wind Turbine Blade Design
+description: Wind turbine design and experimental testing.
 technologies: [MATLAB, Fusion 360, LabVIEW]
 image: /assets/images/4272-turbine.png
 ---
